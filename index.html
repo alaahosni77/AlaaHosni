@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Lectures Practice</title>
+</head>
+<body>
+
+    <section id="basics">
+        <h1>Main Web Page Title (H1)</h1>
+        <p>This is a paragraph practicing <b>Bold Text</b>, <i>Italic Text</i>, and <u>Underlined Text</u>.</p>
+        
+        <hr> <h3>Links and Images</h3>
+        <p>Visit our website: <a href="https://www.google.com" target="_blank">Google Link</a></p>
+        
+        <img src="https://via.placeholder.com/150" alt="Sample Image" width="150">
+    </section>
+
+    <br><hr><br>
+
+    <section id="lists-tables">
+        <h2>Lists Practice</h2>
+        
+        <h4>Unordered List (Bullet points)</h4>
+        <ul>
+            <li>HTML5</li>
+            <li>CSS3</li>
+            <li>JavaScript</li>
+        </ul>
+
+        <h4>Ordered List (Numbered)</h4>
+        <ol type="1">
+            <li>Introduction to Web</li>
+            <li>HTML Basics</li>
+            <li>Advanced HTML</li>
+        </ol>
+
+        <br>
+
+        <h2>Tables Practice</h2>
+        <table border="1" width="80%" cellpadding="10">
+            <thead>
+                <tr bgcolor="#f2f2f2">
+                    <th>Student ID</th>
+                    <th>Student Name</th>
+                    <th>Course</th>
+                    <th>Grade</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>202401</td>
+                    <td>Ahmed Ali</td>
+                    <td>Web Programming</td>
+                    <td>A+</td>
+                </tr>
+                <tr>
+                    <td>202402</td>
+                    <td>Sara Mohamed</td>
+                    <td>Database Systems</td>
+                    <td>B</td>
+                </tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                    <td colspan="3" align="center"><b>Total Registered Students</b></td>
+                    <td><b>2</b></td>
+                </tr>
+            </tfoot>
+        </table>
+    </section>
+
+    <br><hr><br>
+
+    <section id="forms">
+        <h2>Registration Form Practice</h2>
+        
+        <form action="#" method="POST">
+            <label for="username">User Name:</label><br>
+            <input type="text" id="username" name="username" placeholder="Enter your name" required>
+            <br><br>
+
+            <label for="pwd">Password:</label><br>
+            <input type="password" id="pwd" name="pwd">
+            <br><br>
+
+            <label>Gender:</label><br>
+            <input type="radio" id="male" name="gender" value="male">
+            <label for="male">Male</label>
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female">Female</label>
+            <br><br>
+
+            <label>Interests:</label><br>
+            <input type="checkbox" id="web" name="interest" value="web">
+            <label for="web">Web Design</label>
+            <input type="checkbox" id="app" name="interest" value="app">
+            <label for="app">App Development</label>
+            <br><br>
+
+            <label for="city">Select City:</label>
+            <select name="city" id="city">
+                <option value="cairo">Cairo</option>
+                <option value="alex">Alexandria</option>
+                <option value="aswan">Aswan</option>
+            </select>
+            <br><br>
+
+            <label for="message">Your Message:</label><br>
+            <textarea id="message" name="message" rows="4" cols="40"></textarea>
+            <br><br>
+
+            <input type="submit" value="Send Data">
+            <input type="reset" value="Clear Form">
+        </form>
+    </section>
+
+    <br>
+    <footer>
+        <p align="center">© 2026 - HTML Course Practice Task</p>
+    </footer>
+
+</body>
+</html>
